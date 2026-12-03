@@ -1,0 +1,13 @@
+====== REGISTER FILE TEST ======
+PASS  RD1: R1 = 11111111
+PASS  RD2: R2 = 22222222
+PASS  RD1: R15 = deadbeef
+PASS  RD2: R31 = cafef00d
+PASS  two reads at once: R15=deadbeef R1=11111111
+PASS  RD1: R1 = 11111111
+PASS  RD2: R2 = 00000005
+PASS  reset=0 forces RD1=RD2=0
+PASS  RD1: R15 = deadbeef
+================================
+REGISTER FILE: 9 passed, 0 failed
+ALL REGISTER FILE TESTS PASSED
