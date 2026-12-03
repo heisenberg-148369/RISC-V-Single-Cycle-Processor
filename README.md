@@ -1,11 +1,13 @@
-# 32-bit Single-Cycle Processor (Verilog)
+# 32-bit Single-Cycle Processor (System Verilog)
 
 A 32-bit single-cycle processor with a MIPS-style instruction set. Every instruction finishes in one clock cycle.
 The RTL is written in Verilog and saved as SystemVerilog (`.sv`). It was simulated with **Icarus Verilog**, and the waveforms were viewed in **GTKWave**.
 
 ## Architecture
 
-![Processor architecture](docs/architecture.png)
+![Processor architecture]
+<img width="2560" height="1640" alt="image" src="https://github.com/user-attachments/assets/e871cd6e-1d08-4534-9232-04d112706eb0" />
+
 
 **Instruction flow:** PC → Instruction Memory → Control Unit + Register File → ALU → Data Memory → write back.
 **Next PC:** PC + 4, the branch target (`beq`), or the jump target (`j`).
@@ -77,4 +79,9 @@ The **Fibonacci test** checks that all blocks work together. It uses `addi`, `ad
 
 </details>
 
-**Known limitations:** register `$0` is writable, unsupported funct codes run as `add`, and there is no overflow exception.
+Known limitations
+Register $0 can be written (in standard MIPS it is always 0).
+R-type instructions with an unsupported funct code are executed as add.
+The register file is not cleared by reset (only the PC is).
+No overflow exception for add / addi; results wrap around.
+
