@@ -43,7 +43,7 @@ The RTL is written in Verilog and saved as SystemVerilog (`.sv`). It was simulat
 | `rtl/register_file.sv` | Register file (32 × 32-bit) and data memory |
 | `rtl/ALU.sv` | ALU and sign extend |
 | `tb/` | Testbenches: ALU, register file, Fibonacci |
-| `results/` | Text output, `.vcd` waveforms, waveform pictures |
+| `results/` | Text output, waveform pictures |
 
 ## Run
 
